@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>portifolio eduardo </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio - Eduardo</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="https://img.freepik.com/vetores-premium/um-rapaz-com-um-capuz-que-diz-e-um-rapaz_1230457-43316.jpg?semt=ais_hybrid&w=740&q=80" alt="avatar do Eduardo" class="rounded-circle" width="150" height="150">
+        <p class="lead">Eu sou Eduardo</p>
+        <h1>Estudante do Ensino Médio</h1>
+        <p>Estudo na Escola Mário, participo do <strong>Grêmio Estudantil</strong> e desenvolvo 
+           <strong>projetos individuais</strong>. Entre eles, destaco o <strong>Projeto Barbeio</strong>, 
+           que reflete minha criatividade e dedicação.</p>
+        
+        <p><strong>Minhas habilidades</strong></p>
+        <div>
+            <p class="badge bg-secondary">Trabalho em equipe</p>
+            <p class="badge bg-secondary">Organização</p>
+            <p class="badge bg-secondary">Criatividade</p>
+            <p class="badge bg-secondary">Proatividade</p>
+        </div>
+    </header>
+
+    <main class="container mt-5">
+        <h2>Meus Projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://static.vecteezy.com/ti/vetor-gratis/t1/19495567-design-de-logotipo-de-barbearia-e-maquina-de-barbear-vetor.jpg" class="card-img-top" alt="Projeto Barbeio">
+                    <div class="card-body">
+                        <h5 class="card-title">Projeto Barbeio</h5>
+                        <p class="card-text">Um projeto criativo desenvolvido na escola, que demonstra inovação e dedicação.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://portal.ifrn.edu.br/media/images/36751_Comissao_Eleitoral_publica__edital_para_.width-500.jpg" class="card-img-top" alt="Grêmio Estudantil">
+                    <div class="card-body">
+                        <h5 class="card-title">Grêmio Estudantil</h5>
+                        <p class="card-text">Atuação em projetos escolares coletivos, ajudando na organização de atividades.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/5849657-individual-tarefas-black-glifo-icone-produtivo-trabalho-gerenciamento-projeto-completo-parceria-profissional-silhueta-simbolo-em-espaco-branco-solido-pictograma-isolado-ilustracao-vetor.jpg" class="card-img-top" alt="Projetos Individuais">
+                    <div class="card-body">
+                        <h5 class="card-title">Projetos Individuais</h5>
+                        <p class="card-text">Criação e execução de ideias próprias, desenvolvendo autonomia e criatividade.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Projeto 1 -->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto Barbeio</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O <strong>projeto Barbeio</strong> foi desenvolvido na Escola Mário e representa um trabalho criativo e inovador. 
+                       Ele demonstra minha dedicação e capacidade de transformar ideias em ações práticas.</p>
+                    <img src="img/projeto-barbeio.png" class="img-fluid w-100" alt="Projeto Barbeio">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Projeto 2 -->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Grêmio Estudantil</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Minha participação no <strong>Grêmio Estudantil</strong> me proporcionou experiência em liderança, 
+                       organização de eventos e trabalho em equipe, contribuindo para a vida escolar de todos os estudantes.</p>
+                    <img src="img/gremio.png" class="img-fluid w-100" alt="Grêmio Estudantil">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Projeto 3 -->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Projetos Individuais</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Os <strong>projetos individuais</strong> desenvolvidos dentro da escola me ajudaram a praticar autonomia, 
+                       criatividade e responsabilidade. São pequenos trabalhos que mostram meu interesse em aprender sempre mais.</p>
+                    <img src="img/projetos-individuais.png" class="img-fluid w-100" alt="Projetos Individuais">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container py-5 text-center">
+        <h2>Entre em contato</h2>
+        <div class="mb-3">
+            <i class="bi bi-envelope"></i> <a href="mailto:seuemail@email.com">seuemail@email.com</a>
+        </div>
+        <p class="my-5">© Copyright 2024. Produzido por Eduardo</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
